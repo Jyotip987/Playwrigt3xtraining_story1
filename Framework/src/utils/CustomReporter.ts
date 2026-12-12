@@ -98,6 +98,8 @@ class CustomTTAReporter implements Reporter {
     private aiData: { test: string; json: string }[] = [];
     // RCA verdicts produced by the RCA AI agent for failed tests (AI Verdict tab).
     private aiVerdicts: { test: string; file: string; verdict: RcaVerdict }[] = [];
+    // Failed tests that could not be analyzed, with the reason (shown in the AI Verdict tab).
+    private aiVerdictErrors: { test: string; reason: string }[] = [];
     // Verified locator repairs captured from `self-heal` attachments (Self-Heal tab).
     private healReports: { test: string; report: HealReport }[] = [];
     // Flaky analysis comparing this build with the previous one (Flaky tab).
@@ -518,6 +520,10 @@ class CustomTTAReporter implements Reporter {
         );
         if (failures.length === 0) return;
         if (!hasApiKey()) {
+            const reason = 'No LLM API key set in .env.';
+            for (const t of failures) {
+                this.aiVerdictErrors.push({ test: t.fullTitle, reason });
+            }
             console.log('🤖 RCA agent: no LLM API key set — skipping AI verdict.');
             return;
         }
@@ -540,7 +546,9 @@ class CustomTTAReporter implements Reporter {
                 });
                 this.aiVerdicts.push({ test: t.fullTitle, file: t.location, verdict });
             } catch (e) {
-                console.warn(`RCA failed for ${t.title}: ${(e as Error).message}`);
+                const reason = (e as Error).message.split('\n')[0];
+                this.aiVerdictErrors.push({ test: t.fullTitle, reason });
+                console.warn(`RCA failed for ${t.title}: ${reason}`);
             }
         }
     }
@@ -1050,12 +1058,14 @@ class CustomTTAReporter implements Reporter {
         </div>`;
     }
 
-    // AI Verdict tab body: one RCA card per failed test.
+    // AI Verdict tab body: one RCA card per failed test, plus an error card when analysis failed.
     private generateAiVerdictTab(): string {
-        if (this.aiVerdicts.length === 0) {
-            return `<div class="ai-empty">⚖️ No AI verdicts — no failures analyzed in this run.</div>`;
+        if (this.aiVerdicts.length === 0 && this.aiVerdictErrors.length === 0) {
+            return `<div class="ai-empty">⚖️ No failures in this run — nothing to analyze.</div>`;
         }
-        return `<div class="ai-data-list">${this.aiVerdicts.map((v) => this.renderVerdictCard(v)).join('')}</div>`;
+        const verdictCards = this.aiVerdicts.map((v) => this.renderVerdictCard(v)).join('');
+        const errorCards = this.aiVerdictErrors.map((e) => this.renderVerdictErrorCard(e)).join('');
+        return `<div class="ai-data-list">${verdictCards}${errorCards}</div>`;
     }
 
     // Render a single RCA verdict: severity, priority, root cause, fix bullets.
@@ -1074,6 +1084,17 @@ class CustomTTAReporter implements Reporter {
                 </div>
                 <div class="verdict-root"><strong>Root cause:</strong> ${this.escapeHtml(v.verdict.rootCause)}</div>
                 <div class="verdict-fixes"><strong>How to fix:</strong><ul>${fixes}</ul></div>
+            </div>
+        </div>`;
+    }
+
+    // Render an unavailable-verdict card so the tab shows why a failure was not analyzed.
+    private renderVerdictErrorCard(e: { test: string; reason: string }): string {
+        return `
+        <div class="ai-card">
+            <div class="ai-card-title">⚖️ ${this.escapeHtml(e.test)} <span class="verdict-file">analysis unavailable</span></div>
+            <div class="verdict-body">
+                <div class="verdict-root"><strong>AI verdict unavailable:</strong> ${this.escapeHtml(e.reason)}</div>
             </div>
         </div>`;
     }

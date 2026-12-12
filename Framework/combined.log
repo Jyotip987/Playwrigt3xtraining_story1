@@ -484,3 +484,276 @@ function createFormatWrap(opts) {
 function createFormatWrap(opts) {
     return new Format(opts);
   } [undefined] [e2e-checkout] info: AI customer: Shanny Vandervort-Cole [57643-4360] 2026-11-22 13:05:24
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [undefined] [e2e-checkout] info: Step 1: logging in as standard_user 2026-11-22 18:31:07
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [undefined] [LoginPage] info: Open login page 2026-11-22 18:31:07
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [undefined] [LoginPage] info: loginAs standard_user 2026-11-22 18:31:08
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [undefined] [e2e-checkout] info: Step 1: logging in as standard_user 2026-11-22 18:35:47
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [undefined] [LoginPage] info: Open login page 2026-11-22 18:35:47
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [undefined] [LoginPage] info: loginAs standard_user 2026-11-22 18:35:49
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [undefined] [LLMGateway] info: -> openai/gpt-6-luna (509 chars, json) 2026-11-22 18:35:50
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [undefined] [LLMGateway] info: -> openai/gpt-6-luna (1615 chars, json) 2026-11-22 18:35:56
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [undefined] [e2e-checkout] info: Step 1: logging in as standard_user 2026-11-22 18:39:39
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [undefined] [LoginPage] info: Open login page 2026-11-22 18:39:39
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [undefined] [LoginPage] info: loginAs standard_user 2026-11-22 18:39:42
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [undefined] [LLMGateway] info: -> openai/gpt-6-luna (506 chars, json) 2026-11-22 18:39:42
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [undefined] [LLMGateway] info: -> openai/gpt-6-luna (1635 chars, json) 2026-11-22 18:39:49
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [undefined] [e2e-checkout] info: Step 1: logging in as standard_user 2026-11-22 18:42:06
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [undefined] [LoginPage] info: Open login page 2026-11-22 18:42:06
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [undefined] [LoginPage] info: loginAs standard_user 2026-11-22 18:42:08
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [undefined] [LLMGateway] info: -> openai/gpt-6-luna (504 chars, json) 2026-11-22 18:42:11
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [undefined] [LLMGateway] info: -> openai/gpt-6-luna (1599 chars, json) 2026-11-22 18:42:16
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [undefined] [e2e-checkout] info: Step 1: logging in as standard_user 2026-11-22 18:44:13
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [undefined] [LoginPage] info: Open login page 2026-11-22 18:44:13
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [undefined] [LoginPage] info: loginAs standard_user 2026-11-22 18:44:14
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [undefined] [LLMGateway] info: -> openai/gpt-6-luna (509 chars, json) 2026-11-22 18:44:14
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [undefined] [LLMGateway] info: <- openai/gpt-6-luna 3313ms (in 221 / out 69 tokens) 2026-11-22 18:44:18
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [undefined] [e2e-checkout] info: Step 1: logging in as standard_user 2026-11-22 23:48:24
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [undefined] [LoginPage] info: Open login page 2026-11-22 23:48:24
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [undefined] [LoginPage] info: loginAs standard_user 2026-11-22 23:48:26
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [undefined] [LLMGateway] info: -> openai/gpt-6-luna (507 chars, json) 2026-11-22 23:48:27
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [undefined] [LLMGateway] info: <- openai/gpt-6-luna 2827ms (in 221 / out 65 tokens) 2026-11-22 23:48:30
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [undefined] [e2e-checkout-failure] info: Step 1: logging in as standard_user 2026-11-24 08:15:29
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [undefined] [LoginPage] info: Open login page 2026-11-24 08:15:29
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [undefined] [LoginPage] info: loginAs standard_user 2026-11-24 08:15:30
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [undefined] [LLMGateway] info: -> openai/gpt-6-luna (505 chars, json) 2026-11-24 08:15:31
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [undefined] [LLMGateway] info: -> openai/gpt-6-luna (1764 chars, json) 2026-11-24 08:15:35
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [undefined] [e2e-checkout] info: Step 1: logging in as standard_user 2026-12-05 16:28:39
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [undefined] [LoginPage] info: Open login page 2026-12-05 16:28:39
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [undefined] [LoginPage] info: loginAs standard_user 2026-12-05 16:28:40
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [undefined] [LLMGateway] info: -> openai/gpt-6-luna (512 chars, json) 2026-12-05 16:28:40
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [undefined] [LLMGateway] info: -> openai/gpt-6-luna (1753 chars, json) 2026-12-05 16:28:43
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [undefined] [e2e-checkout] info: Step 1: logging in as standard_user 2026-12-05 16:33:00
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [undefined] [LoginPage] info: Open login page 2026-12-05 16:33:00
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [undefined] [LoginPage] info: loginAs standard_user 2026-12-05 16:33:01
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [undefined] [LLMGateway] info: -> openai/gpt-6-luna (507 chars, json) 2026-12-05 16:33:03
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [undefined] [LLMGateway] info: <- openai/gpt-6-luna 3112ms (in 221 / out 56 tokens) 2026-12-05 16:33:06
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [info] [e2e-checkout]: Step 1: logging in as standard_user 2026-12-05 16:51:31
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [info] [LoginPage]: Open login page 2026-12-05 16:51:31
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [info] [LoginPage]: loginAs standard_user 2026-12-05 16:51:32
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [info] [LLMGateway]: -> openai/gpt-6-luna (510 chars, json) 2026-12-05 16:51:33
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [info] [LLMGateway]: <- openai/gpt-6-luna 3224ms (in 222 / out 61 tokens) 2026-12-05 16:51:36
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [info] [e2e-checkout-failure]: Step 1: logging in as standard_user 2026-12-05 16:52:15
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [info] [LoginPage]: Open login page 2026-12-05 16:52:15
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [info] [LoginPage]: loginAs standard_user 2026-12-05 16:52:17
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [info] [LLMGateway]: -> openai/gpt-6-luna (505 chars, json) 2026-12-05 16:52:17
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [info] [LLMGateway]: <- openai/gpt-6-luna 2715ms (in 221 / out 71 tokens) 2026-12-05 16:52:20
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [info] [LLMGateway]: -> openai/gpt-6-luna (1616 chars, json) 2026-12-05 16:52:23
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [info] [LLMGateway]: -> openai/gpt-4o-mini (872 chars, json) 2026-12-05 17:01:17
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [warn] [LLMGateway]: retry 1/2 for openai in 1000ms 2026-12-05 17:01:19
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [warn] [LLMGateway]: retry 2/2 for openai in 2000ms 2026-12-05 17:01:20
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [info] [e2e-checkout-failure]: Step 1: logging in as standard_user 2026-12-05 17:04:28
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [info] [LoginPage]: Open login page 2026-12-05 17:04:28
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [info] [LoginPage]: loginAs standard_user 2026-12-05 17:04:29
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [info] [LLMGateway]: -> openai/gpt-4o-mini (508 chars, json) 2026-12-05 17:04:30
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [warn] [LLMGateway]: retry 1/2 for openai in 1000ms 2026-12-05 17:04:31
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [warn] [LLMGateway]: retry 2/2 for openai in 2000ms 2026-12-05 17:04:32
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [info] [LLMGateway]: -> openai/gpt-4o-mini (1908 chars, json) 2026-12-05 17:04:37
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [warn] [LLMGateway]: retry 1/2 for openai in 1000ms 2026-12-05 17:04:37
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [warn] [LLMGateway]: retry 2/2 for openai in 2000ms 2026-12-05 17:04:39
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [info] [e2e-checkout]: Step 1: logging in as standard_user 2026-12-10 10:20:14
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [info] [LoginPage]: Open login page 2026-12-10 10:20:14
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [info] [LoginPage]: loginAs standard_user 2026-12-10 10:20:15
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [info] [LLMGateway]: -> openai/gpt-4o-mini (2195 chars, json) 2026-12-10 10:20:24
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [info] [e2e-checkout]: Step 1: logging in as standard_user 2026-12-11 07:50:23
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [info] [LoginPage]: Open login page 2026-12-11 07:50:23
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [info] [LoginPage]: loginAs standard_user 2026-12-11 07:50:24
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [info] [LLMGateway]: -> openai/gpt-4o-mini (2195 chars, json) 2026-12-11 07:50:33
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [info] [e2e-checkout]: Step 1: logging in as standard_user 2026-12-11 07:51:55
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [info] [LoginPage]: Open login page 2026-12-11 07:51:55
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [info] [LoginPage]: loginAs standard_user 2026-12-11 07:51:56
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [info] [LLMGateway]: -> openai/gpt-4o-mini (2195 chars, json) 2026-12-11 07:52:05
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [info] [e2e-checkout]: Step 1: logging in as standard_user 2026-12-11 07:53:54
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [info] [LoginPage]: Open login page 2026-12-11 07:53:54
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [info] [LoginPage]: loginAs standard_user 2026-12-11 07:53:56
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [info] [LLMGateway]: -> openai/gpt-4o-mini (1834 chars, json) 2026-12-11 07:54:05
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [info] [LoginPage]: Open login page 2026-12-11 07:55:27
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [info] [LoginPage]: Open login page 2026-12-11 07:55:28
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [info] [LoginPage]: loginAs locked_out_user 2026-12-11 07:55:29
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [info] [LoginPage]: loginAs locked_out_user 2026-12-11 07:55:29
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [info] [LLMGateway]: -> openai/gpt-4o-mini (2289 chars, json) 2026-12-11 07:55:46
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [info] [e2e-checkout]: Step 1: logging in as standard_user 2026-12-11 08:01:46
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [info] [LoginPage]: Open login page 2026-12-11 08:01:46
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [info] [LoginPage]: loginAs standard_user 2026-12-11 08:01:47
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [info] [LLMGateway]: -> openai/gpt-4o-mini (2411 chars, json) 2026-12-11 08:01:57

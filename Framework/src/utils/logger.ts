@@ -1,8 +1,8 @@
 import winston from "winston";
-const { combine, timestamp, label, printf, errors, colorize } = winston.format;
-const lineFormat = printf(({ level, message, label, timestamp: ts, scope }) => {
+const { combine, timestamp, printf, errors, colorize } = winston.format;
+const lineFormat = printf(({ level, message, timestamp: ts, scope }) => {
   const tag = scope ? ` [${scope as string}]` : "";
-  return `${timestamp} [${label}]${tag} ${level}: ${message as string} ${ts as string}`;
+  return `${timestamp} [${level}]${tag}: ${message as string} ${ts as string}`;
 });
 
 export const logger = winston.createLogger({

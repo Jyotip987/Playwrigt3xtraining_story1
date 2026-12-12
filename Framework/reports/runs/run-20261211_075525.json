@@ -1,0 +1,7 @@
+{
+  "runId": "20261211_075525",
+  "tests": {
+    "chromium › e2e\\e2e-checkout_validFixture.spec.ts › @PO @Regression E2E @Checkout Checkout Feature › should reject login for a locked-out user": "passed",
+    "chromium › e2e\\e2e-checkout_validFixture.spec.ts › @PO @Regression E2E @Checkout Checkout Feature › should complete checkout successfully": "failed"
+  }
+}

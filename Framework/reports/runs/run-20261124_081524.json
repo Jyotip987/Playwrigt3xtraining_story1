@@ -1,0 +1,6 @@
+{
+  "runId": "20261124_081524",
+  "tests": {
+    "chromium › aiTests\\e2e-checkout-failure.spec.ts › @P0 @Regression E2E @Checkout Checkout Feature (Failure) › should fail checkout deliberately to trigger the AI verdict": "failed"
+  }
+}
