@@ -13,6 +13,7 @@
 import { test, expect } from '@fixtures/test-base';
 import { credentials } from '@config/credentials';
 import { createLogger } from '@utils/logger';
+import { DataGenerator} from '@utils/DataGenerator'
 import console from 'node:console';
 
 const FIRST_ITEM_ID = 'test-allthethings-tshirt-red';
@@ -34,14 +35,15 @@ test.describe('@P0 @Regression E2E @Checkout Checkout Feature', () => {
         checkoutCompletePage
 
     }) => {
-
+const constumer = DataGenerator.customerCheckOut()
         await inventoryPage.open()
         await inventoryPage.addToCart(FIRST_ITEM_ID);
         await cartPage.open();
         expect(await cartPage.rowCount()).toBe(1)
         await cartPage.checkout()
         await checkoutStepOnePage.assertLoaded()
-
+        await checkoutStepOnePage.fillGuest(constumer)
+        await checkoutStepOnePage.continue()
         await checkoutStepTwoPage.assertLoaded()
         await checkoutStepTwoPage.finish();
         await checkoutCompletePage.assertOrderComplete();
