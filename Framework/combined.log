@@ -481,3 +481,24 @@ function createFormatWrap(opts) {
 function createFormatWrap(opts) {
     return new Format(opts);
   } [undefined] [LoginPage] info: loginAs standard_user 2026-12-12 17:48:04
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [undefined] [e2e-checkout] info: Step 1: logging in as standard_user 2026-12-12 17:51:17
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [undefined] [LoginPage] info: Open login page 2026-12-12 17:51:17
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [undefined] [LoginPage] info: loginAs standard_user 2026-12-12 17:51:21
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [undefined] [LoginPage] info: Open login page 2026-12-14 23:09:10
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [undefined] [LoginPage] info: loginAs locked_out_user 2026-12-14 23:09:12
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [undefined] [LoginPage] info: Open login page 2026-12-14 23:09:57
+function createFormatWrap(opts) {
+    return new Format(opts);
+  } [undefined] [LoginPage] info: loginAs locked_out_user 2026-12-14 23:09:58
